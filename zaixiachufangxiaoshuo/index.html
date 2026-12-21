@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>下厨房小说_美食言情在线阅读_厨房小说推荐</title>
+<meta name="description" content="下厨房小说专注美食言情故事，汇集厨房题材长篇小说、短篇连载与作者专栏，提供在线阅读、书单推荐与读者互动，让厨房烟火气。">
+<meta name="keywords" content="下厨房小说,美食言情,厨房小说,下厨房在线阅读">
+<meta property="og:title" content="下厨房小说_美食言情在线阅读_厨房小说推荐">
+<meta property="og:description" content="下厨房小说：围绕厨房与餐桌展开的美食言情阅读平台，在线看美食小说、追更连载与书单。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#b34a2e;
+  --brand-dark:#7f3320;
+  --brand-soft:#f6e2d8;
+  --accent:#3f7d63;
+  --accent-soft:#dcefe5;
+  --ink:#231a17;
+  --ink-2:#4b3a34;
+  --muted:#7a6a63;
+  --line:#e7dcd3;
+  --bg:#fdf9f6;
+  --bg-2:#fff;
+  --shadow:0 10px 30px rgba(83,52,36,.10);
+  --radius:16px;
+  --wrap:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;font-size:clamp(15px,.34vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand-soft);color:var(--brand-dark)}
+.wrap{width:min(92%,var(--wrap));margin-inline:auto}
+
+/* 顶部条 */
+.topbar{background:var(--brand-dark);color:#fff;font-size:.82rem}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:36px;flex-wrap:wrap}
+.topbar span{opacity:.9}
+
+/* 导航 */
+.nav{position:sticky;top:0;z-index:60;background:rgba(253,249,246,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{font-weight:800;font-size:1.22rem;letter-spacing:.02em;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;white-space:nowrap}
+.logo i{width:28px;height:28px;border-radius:9px;background:linear-gradient(140deg,var(--brand),var(--accent));display:inline-block;flex:none}
+.menu{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.menu a{padding:.5rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.95rem;transition:.2s}
+.menu a:hover,.menu a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg-2)}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(150deg,#fdeee6 0%,#fdf9f6 55%,#e8f2ec 100%);padding:clamp(2.4rem,6vw,4.4rem) 0}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(179,74,46,.16),transparent 65%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.kicker{display:inline-flex;align-items:center;gap:.45rem;background:var(--bg-2);border:1px solid var(--line);color:var(--brand-dark);font-size:.82rem;padding:.32rem .8rem;border-radius:999px;box-shadow:var(--shadow)}
+h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--brand);position:relative}
+h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.08em;height:.28em;background:var(--brand-soft);z-index:-1;border-radius:4px}
+.lead{color:var(--ink-2);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.96rem;transition:.22s;border:1px solid transparent}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(179,74,46,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{border-color:var(--line);background:var(--bg-2);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark)}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:1.9rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats span{font-size:.84rem;color:var(--muted)}
+.hero-art{position:relative}
+.hero-art img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{position:absolute;bottom:-16px;left:-10px;background:var(--bg-2);border:1px solid var(--line);border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.8rem;color:var(--ink-2)}
+.hero-badge b{color:var(--accent);display:block;font-size:.95rem}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.eyebrow{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--brand);font-weight:700}
+h2{font-size:clamp(1.45rem,2.8vw,2.1rem);line-height:1.3;margin:.4rem 0 .5rem}
+h3{font-size:clamp(1.06rem,1.6vw,1.24rem);line-height:1.4}
+.sec-head p{color:var(--muted)}
+
+/* 特色三栏 */
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.feature{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;transition:.25s}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-soft)}
+.feature .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-size:1.3rem;margin-bottom:.9rem}
+.feature p{color:var(--ink-2);font-size:.93rem;margin-top:.4rem}
+
+/* 书单筛选 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search{position:relative;flex:1 1 240px;min-width:200px}
+.search input{width:100%;padding:.7rem 1rem .7rem 2.4rem;border-radius:999px;border:1px solid var(--line);background:var(--bg-2);font-size:.94rem;color:var(--ink)}
+.search input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.search::before{content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.6}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{padding:.46rem 1rem;border-radius:999px;border:1px solid var(--line);background:var(--bg-2);font-size:.86rem;color:var(--ink-2);transition:.2s}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{display:none;padding:1.6rem;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:var(--bg-2)}
+.books{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.2rem}
+.book{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.book:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-soft)}
+.book .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.book .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.book:hover .thumb img{transform:scale(1.06)}
+.book .chip{position:absolute;top:.7rem;left:.7rem;background:rgba(35,26,23,.72);color:#fff;font-size:.74rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px)}
+.book .body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.book h3{font-size:1.02rem}
+.book p{font-size:.87rem;color:var(--muted);flex:1}
+.book .meta{display:flex;align-items:center;gap:.5rem;font-size:.8rem;color:var(--muted);border-top:1px solid var(--line);padding-top:.7rem}
+.actions{display:flex;gap:.4rem;margin-top:.2rem}
+.act{display:inline-flex;align-items:center;gap:.3rem;font-size:.82rem;padding:.32rem .65rem;border-radius:999px;border:1px solid var(--line);color:var(--ink-2);transition:.2s;background:var(--bg)}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.on{background:var(--brand-soft);border-color:var(--brand-soft);color:var(--brand-dark);font-weight:600}
+.act.like.on{background:#fde4e4;color:#b32424;border-color:#f7c9c9}
+
+/* 连载/长文 */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3.5vw,2.6rem);align-items:start}
+.article-list{display:flex;flex-direction:column;gap:1rem}
+.art{border:1px solid var(--line);background:var(--bg-2);border-radius:var(--radius);padding:1rem 1.1rem;transition:.25s}
+.art:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.art .row{display:flex;gap:1rem}
+.art img{width:118px;height:82px;object-fit:cover;border-radius:10px;flex:none}
+.art h3{font-size:1rem;margin-bottom:.25rem}
+.art p{font-size:.87rem;color:var(--muted)}
+.art .date{font-size:.78rem;color:var(--accent);font-weight:600}
+.aside{background:linear-gradient(165deg,#fff,#fdf3ee);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.aside h3{margin-bottom:.8rem}
+.aside ol{display:flex;flex-direction:column;gap:.85rem}
+.aside li{display:flex;gap:.7rem;font-size:.9rem;color:var(--ink-2)}
+.aside li b{color:var(--brand);font-size:1.05rem;line-height:1.4}
+
+/* 作者卡片 */
+.authors{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem}
+.author{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;text-align:center;transition:.25s}
+.author:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.author img{width:78px;height:78px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;border:3px solid var(--brand-soft)}
+.author p{font-size:.86rem;color:var(--muted);margin:.35rem 0 .9rem}
+.author .fans{font-size:.8rem;color:var(--accent);font-weight:600}
+.link-btn{border:1px solid var(--line);background:var(--bg);padding:.42rem .95rem;border-radius:999px;font-size:.85rem;transition:.2s}
+.link-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+
+/* 评论区 */
+.comments{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.cmt{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.cmt .who{display:flex;align-items:center;gap:.7rem;margin-bottom:.6rem}
+.cmt .who img{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.cmt .who b{font-size:.92rem}
+.cmt .who span{font-size:.78rem;color:var(--muted);display:block}
+.cmt p{font-size:.9rem;color:var(--ink-2)}
+.cmt .more{margin-top:.7rem}
+.cmt .more-body{display:none;margin-top:.7rem;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.88rem;color:var(--muted)}
+.cmt.open .more-body{display:block}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:.75rem;max-width:900px}
+.qa{border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-2);overflow:hidden}
+.qa button{width:100%;text-align:left;padding:1rem 1.1rem;font-weight:600;font-size:.98rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink)}
+.qa button:hover{color:var(--brand-dark)}
+.qa button::after{content:"＋";color:var(--brand);font-weight:700;flex:none;transition:.2s}
+.qa.open button::after{content:"－"}
+.qa .ans{display:none;padding:0 1.1rem 1.05rem;font-size:.9rem;color:var(--ink-2)}
+.qa.open .ans{display:block}
+
+/* CTA */
+.cta{background:linear-gradient(135deg,#7f3320,#b34a2e 60%,#3f7d63);color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center}
+.cta h2{color:#fff;margin:0 0 .5rem}
+.cta p{color:rgba(255,255,255,.85);font-size:.95rem}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.cta input{flex:1 1 200px;padding:.72rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;font-size:.92rem}
+.cta input::placeholder{color:rgba(255,255,255,.65)}
+.cta input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.2)}
+.cta .btn{background:#fff;color:var(--brand-dark)}
+.cta .btn:hover{background:#fdf3ee;transform:translateY(-2px)}
+.cta-note{font-size:.78rem;color:rgba(255,255,255,.72);margin-top:.7rem}
+
+/* 页脚 */
+footer{background:#2a1c17;color:#e8dcd5;padding:clamp(2rem,5vw,3.2rem) 0 1.4rem;margin-top:2rem}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+footer p,footer li{font-size:.86rem;color:#bfa99f}
+footer a:hover{color:#fff}
+footer li{margin-bottom:.45rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#a08c83}
+
+/* 浮动控件 */
+.fab{position:fixed;right:16px;bottom:18px;display:flex;flex-direction:column;gap:.55rem;z-index:70}
+.fab button{width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(127,51,32,.32);font-size:.8rem;transition:.2s}
+.fab button:hover{background:var(--brand-dark);transform:translateY(-3px)}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#2a1c17;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.87rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal{position:fixed;inset:0;background:rgba(35,26,23,.55);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:120}
+.modal.show{display:flex}
+.modal-box{background:var(--bg-2);border-radius:20px;max-width:520px;width:100%;padding:1.5rem;box-shadow:0 20px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto}
+.modal-box h3{margin-bottom:.6rem}
+.modal-box p{font-size:.9rem;color:var(--ink-2);margin-bottom:.5rem}
+.modal-close{margin-top:1rem;width:100%;padding:.65rem;border-radius:999px;background:var(--brand);color:#fff;font-weight:600}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{order:-1;max-width:560px}
+  .features{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .comments{grid-template-columns:1fr}
+  .foot{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--bg-2);border-bottom:1px solid var(--line);padding:.6rem;gap:.2rem;box-shadow:var(--shadow)}
+  .menu.open{display:flex}
+  .menu a{width:100%;padding:.7rem .9rem}
+  .burger{display:block}
+  .features{grid-template-columns:1fr}
+  .foot{grid-template-columns:1fr}
+  .art .row{gap:.75rem}
+  .art img{width:92px;height:70px}
+  .topbar .wrap{justify-content:center;text-align:center}
+  .hero-stats b{font-size:1.25rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>下厨房小说 · 美食言情在线阅读平台</span>
+    <span>2026年12月3日 更新 · 本周新上架 18 部厨房题材小说</span>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top"><i aria-hidden="true"></i>下厨房小说</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu" id="menu" aria-label="主导航">
+      <a href="#features">平台特色</a>
+      <a href="#books">热读书单</a>
+      <a href="#serial">连载更新</a>
+      <a href="#authors">作者专栏</a>
+      <a href="#talk">读者热议</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入书友会</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">🔥 烟火气里的爱情故事</span>
+      <h1>在<em>下厨房小说</em>里，读一段热气腾腾的人生</h1>
+      <p class="lead">下厨房小说把灶台、汤锅与餐桌写进爱情与成长。这里既有深夜加班的番茄牛腩，也有清晨五点的老面馒头；有轻快的甜宠美食言情，也有写实细腻的乡土厨房长篇。翻开一页，油烟机的声音、砂锅的咕嘟声和一句小心烫，就是故事的开场。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#books">开始挑书</a>
+        <a class="btn btn-ghost" href="#join">订阅更新</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>2,860+</b><span>在库作品</span></div>
+        <div><b>37 万</b><span>累计阅读人次</span></div>
+        <div><b>每日 6:00</b><span>固定更新时段</span></div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=70" alt="明亮厨房里正在烹饪的双手与热气腾腾的锅，对应下厨房小说的厨房场景" loading="eager" width="900" height="675">
+      <div class="hero-badge"><b>本周推荐</b>《砂锅里面下着雪》</div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Platform</div>
+      <h2>为什么读者喜欢在下厨房小说追更</h2>
+      <p>我们只做一件事：让厨房题材的文字好读、好找、好追。选题围绕食物与情感的交集，章节节奏舒服，读者可以按口味筛选，也可以按连载状态挑书。</p>
+    </div>
+    <div class="features">
+      <article class="feature">
+        <div class="ic" aria-hidden="true">🍲</div>
+        <h3>食物是线索，不是装饰</h3>
+        <p>在下厨房小说里，每一道菜都推动情节。红烧肉的火候考验耐心，一碗阳春面化解误会，人物关系随着菜谱一步步展开，读起来扎实而具体。</p>
+      </article>
+      <article class="feature">
+        <div class="ic" aria-hidden="true">📖</div>
+        <h3>长短篇兼顾的阅读节奏</h3>
+        <p>通勤十分钟能读完的短篇、适合周末一口气刷的长篇连载，都由编辑人工核对章节质量与更新频率，下厨房小说的书单因此更适合日常阅读。</p>
+      </article>
+      <article class="feature">
+        <div class="ic" aria-hidden="true">💬</div>
+        <h3>读者讨论自带菜谱彩蛋</h3>
+        <p>每部作品下的评论区允许补充做法与食材替换建议。读者在读美食言情的同时交换厨房经验，让下厨房小说的讨论区一直保持温度。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="books" style="background:var(--bg-2);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Book List</div>
+      <h2>下厨房小说热读书单</h2>
+      <p>用搜索框或标签筛选你想看的题材。支持甜宠美食言情、写实厨房长篇、古法家常菜与治愈系短篇，点击标题即可收藏。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search">
+        <input type="search" id="searchInput" placeholder="搜索书名、作者或关键词，如 砂锅 / 面食 / 甜宠" aria-label="搜索下厨房小说书单">
+      </div>
+      <div class="tags" id="tagBar" role="group" aria-label="题材筛选">
+        <button class="tag" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="tag" data-tag="美食言情" aria-pressed="false">美食言情</button>
+        <button class="tag" data-tag="厨房日常" aria-pressed="false">厨房日常</button>
+        <button class="tag" data-tag="古法家常" aria-pressed="false">古法家常</button>
+        <button class="tag" data-tag="治愈短篇" aria-pressed="false">治愈短篇</button>
+      </div>
+    </div>
+
+    <div class="books" id="booksGrid">
+      <article class="book" data-tag="美食言情" data-text="砂锅 雪 甜宠 面食 烟火">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=70" alt="砂锅里炖着热汤，对应美食言情小说《砂锅里面下着雪》的厨房氛围" loading="lazy" width="700" height="438"><span class="chip">美食言情</span></div>
+        <div class="body">
+          <h3>砂锅里面下着雪</h3>
+          <p>冬夜小馆的店主与常来的建筑师，用一锅约好的菌菇汤，把各自的沉默慢慢炖开。全书三十四章，食物描写细致。</p>
+          <div class="meta"><span>辛小禾</span><span>·</span><span>连载中 · 已更 27 章</span></div>
+          <div class="actions">
+            <button class="act like" data-like="128">👍 <span>128</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-title="《砂锅里面下着雪》- 下厨房小说">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book" data-tag="厨房日常" data-text="面食 早餐 小馆 治愈">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=70" alt="烤箱里刚出炉的面包与面团，对应厨房日常小说《清晨五点的老面》" loading="lazy" width="700" height="438"><span class="chip">厨房日常</span></div>
+        <div class="body">
+          <h3>清晨五点的老面</h3>
+          <p>一家三代守着的面食铺子，揉面声里有父女的和解，也有邻里之间的琐碎照拂。适合通勤路上读的温暖日常。</p>
+          <div class="meta"><span>陈师傅</span><span>·</span><span>已完结 · 42 章</span></div>
+          <div class="actions">
+            <button class="act like" data-like="96">👍 <span>96</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-title="《清晨五点的老面》- 下厨房小说">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book" data-tag="古法家常" data-text="红烧 家常菜 传承 老灶">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=700&q=70" alt="灶台上摆着几道家常菜，对应古法家常小说《旧灶台上的红烧》" loading="lazy" width="700" height="438"><span class="chip">古法家常</span></div>
+        <div class="body">
+          <h3>旧灶台上的红烧</h3>
+          <p>一封旧食谱引出的家族往事。读者跟着女主角学做冰糖炒色，也读懂长辈藏在酱油里的心意。</p>
+          <div class="meta"><span>林见川</span><span>·</span><span>连载中 · 已更 19 章</span></div>
+          <div class="actions">
+            <button class="act like" data-like="142">👍 <span>142</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-title="《旧灶台上的红烧》- 下厨房小说">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book" data-tag="治愈短篇" data-text="深夜 泡面 加班 陪伴">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=70" alt="厨房里正在煮的一锅热食与蒸汽，对应治愈短篇《深夜泡面的第七种做法》" loading="lazy" width="700" height="438"><span class="chip">治愈短篇</span></div>
+        <div class="body">
+          <h3>深夜泡面的第七种做法</h3>
+          <p>六个加班的夜晚，六种泡面吃法，第七次有人敲响了门。短小但耐读，结尾留给读者一点余温。</p>
+          <div class="meta"><span>苏晚</span><span>·</span><span>已完结 · 12 章</span></div>
+          <div class="actions">
+            <button class="act like" data-like="211">👍 <span>211</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-title="《深夜泡面的第七种做法》- 下厨房小说">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book" data-tag="美食言情" data-text="西餐 甜点 告白 柠檬">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=700&q=70" alt="摆盘精致的甜点与柠檬片，对应美食言情小说《柠檬挞与告白信》" loading="lazy" width="700" height="438"><span class="chip">美食言情</span></div>
+        <div class="body">
+          <h3>柠檬挞与告白信</h3>
+          <p>甜点师与插画师合租一间小厨房，酸味与甜味在配比中较劲。故事后半段有一场关于糖度的争执。</p>
+          <div class="meta"><span>周涵</span><span>·</span><span>连载中 · 已更 33 章</span></div>
+          <div class="actions">
+            <button class="act like" data-like="87">👍 <span>87</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-title="《柠檬挞与告白信》- 下厨房小说">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book" data-tag="厨房日常" data-text="菜市场 海鲜 市井 邻里">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=700&q=70" alt="菜市场的新鲜蔬菜摊位，对应厨房日常小说《菜市场七点半》" loading="lazy" width="700" height="438"><span class="chip">厨房日常</span></div>
+        <div class="body">
+          <h3>菜市场七点半</h3>
+          <p>清晨七点半的菜市场是故事的舞台，卖豆腐的摊主、跑堂的学徒和挑剔的食客，构成了最鲜活的人间烟火。</p>
+          <div class="meta"><span>何小舟</span><span>·</span><span>连载中 · 已更 15 章</span></div>
+          <div class="actions">
+            <button class="act like" data-like="64">👍 <span>64</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-title="《菜市场七点半》- 下厨房小说">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="empty" id="emptyTip">没有匹配的下厨房小说，试试“砂锅”“面食”或取消筛选条件。</div>
+  </div>
+</section>
+
+<section id="serial">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Serial Updates</div>
+      <h2>连载更新与厨房笔记</h2>
+      <p>每日 6:00 更新章节，同时发布作者写下的厨房手记。既有新书开更的资讯，也有食材与做法的延伸阅读。</p>
+    </div>
+    <div class="split">
+      <div class="article-list">
+        <article class="art">
+          <div class="row">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=400&q=70" alt="餐厅后厨的灶台与升腾的热气，对应下厨房小说连载更新资讯" loading="lazy" width="400" height="300">
+            <div>
+              <div class="date">2026-12-01</div>
+              <h3>《旧灶台上的红烧》更新第 19 章：糖色终于炒到位</h3>
+              <p>本章把厨房手艺和人物心境写在一起：火候太急会发苦，关系也一样。作者林见川在章节后附上了冰糖炒色的三个判断标准。</p>
+            </div>
+          </div>
+        </article>
+        <article class="art">
+          <div class="row">
+            <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=400&q=70" alt="案板上摆放的新鲜蔬果与厨具，对应下厨房小说的古法家常篇章" loading="lazy" width="400" height="300">
+            <div>
+              <div class="date">2026-11-28</div>
+              <h3>新书上架：古法家常系列《腌菜坛口的月亮》开更</h3>
+              <p>以腌菜坛子为线索的乡土长篇，写三代女性的厨房记忆。开更首日更新三章，建议从第一章的秋日晾晒读起，风味更足。</p>
+            </div>
+          </div>
+        </article>
+        <article class="art">
+          <div class="row">
+            <img src="https://images.unsplash.com/photo-1495521821757-a1efb6729352?auto=format&fit=crop&w=400&q=70" alt="厨房里煮着汤的锅与调料瓶，对应美食言情小说的美食描写解析" loading="lazy" width="400" height="300">
+            <div>
+              <div class="date">2026-11-24</div>
+              <h3>为什么美食言情里的汤总是慢炖</h3>
+              <p>编辑部的厨房笔记：慢炖意味着等待，也意味着耐心。在下厨房小说的美食言情类作品中，汤锅承担了让情节沉淀的功能，值得一读再看。</p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <aside class="aside" aria-label="本周下厨房小说榜单">
+        <h3>本周阅读榜</h3>
+        <ol>
+          <li><b>01</b><span>《深夜泡面的第七种做法》—— 治愈短篇人气第一，读完会想煮面。</span></li>
+          <li><b>02</b><span>《旧灶台上的红烧》—— 古法家常类上升最快，收藏量破八千。</span></li>
+          <li><b>03</b><span>《砂锅里面下着雪》—— 美食言情长线连载，新章引热议。</span></li>
+          <li><b>04</b><span>《清晨五点的老面》—— 已完结但仍在榜，适合推荐给朋友。</span></li>
+          <li><b>05</b><span>《菜市场七点半》—— 市井厨房日常，评论区菜谱最多。</span></li>
+        </ol>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="authors" style="background:var(--bg-2);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Writers</div>
+      <h2>厨房里的作者们</h2>
+      <p>他们中有真正在餐馆掌勺的人，也有靠母亲菜谱长大的写作者。点击查看作者简介，了解他们写厨房小说的起点。</p>
+    </div>
+    <div class="authors">
+      <article class="author">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70" alt="下厨房小说作者辛小禾的头像" loading="lazy" width="200" height="200">
+        <h3>辛小禾</h3>
+        <p>《砂锅里面下着雪》作者，擅长把慢火细炖写成情感节奏，主张“菜好了，人才愿意说话”。</p>
+        <div class="fans">粉丝 12,480</div>
+        <button class="link-btn" onclick="openModal('辛小禾','曾在小馆后厨工作六年，现专注美食言情创作。已发布《砂锅里面下着雪》《一碗清汤》两部下厨房小说，连载更新稳定，每周三、周六 6:00 更新章节。')">查看作者简介</button>
+      </article>
+      <article class="author">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="下厨房小说作者林见川的头像" loading="lazy" width="200" height="200">
+        <h3>林见川</h3>
+        <p>《旧灶台上的红烧》作者，偏爱古法家常，反复强调酱油、糖色与耐心的比例。</p>
+        <div class="fans">粉丝 9,730</div>
+        <button class="link-btn" onclick="openModal('林见川','记录家族老灶台二十年，写作取材于真实家常做法。代表作为下厨房小说古法家常系列《旧灶台上的红烧》，另著有中篇《秋日晾晒》。')">查看作者简介</button>
+      </article>
+      <article class="author">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="下厨房小说作者苏晚的头像" loading="lazy" width="200" height="200">
+        <h3>苏晚</h3>
+        <p>治愈系短篇写作者，喜欢把夜宵与通勤写成小故事，被读者称为“深夜厨房笔记”。</p>
+        <div class="fans">粉丝 15,260</div>
+        <button class="link-btn" onclick="openModal('苏晚','下厨房小说人气短篇作者，擅长用一顿夜宵承载人物情绪。代表作《深夜泡面的第七种做法》评论量长期居分类前列。')">查看作者简介</button>
+      </article>
+      <article class="author">
+        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=70" alt="下厨房小说作者周涵的头像" loading="lazy" width="200" height="200">
+        <h3>周涵</h3>
+        <p>甜点师转行的写作者，把配比、温度与甜度写进美食言情，笔下有柠檬味的争执。</p>
+        <div class="fans">粉丝 7,412</div>
+        <button class="link-btn" onclick="openModal('周涵','甜点师出身，关注糖度与关系的微妙平衡。代表作为下厨房小说《柠檬挞与告白信》，另在小妹短篇集发表厨房小寓言。')">查看作者简介</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="talk">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Reader Voices</div>
+      <h2>读者热议：他们怎么读下厨房小说</h2>
+      <p>评论区是下厨房小说另一个灶台。点开“展开”能看到读者补充的做法与阅读感受。</p>
+    </div>
+    <div class="comments">
+      <article class="cmt">
+        <div class="who">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=100&q=70" alt="读者小满的头像" loading="lazy" width="100" height="100">
+          <div><b>小满</b><span>2026-12-02 读《砂锅里面下着雪》</span></div>
+        </div>
+        <p>读到第 26 章，书里写菌菇汤要先煎后炖，我照着做了一次，确实比直接下水清甜。下厨房小说最好的一点，是美食描写不只香，还能真的复刻。</p>
+        <button class="more link-btn" aria-expanded="false">展开</button>
+        <div class="more-body">补充：作者在评论里回复说砂锅要提前用温水润一下，避免干烧开裂。另外这一章提到的“先煎后炖”适合口蘑和蟹味菇，香菇会稍微抢味。</div>
+      </article>
+      <article class="cmt">
+        <div class="who">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=70" alt="读者阿棠的头像" loading="lazy" width="100" height="100">
+          <div><b>阿棠</b><span>2026-11-30 读《旧灶台上的红烧》</span></div>
+        </div>
+        <p>糖色那段写得太真实。以前总把冰糖炒糊，看完第 19 章知道要看泡泡大小，火不要开大。这种把厨房手艺写成情节的做法，在下厨房小说里很少见。</p>
+        <button class="more link-btn" aria-expanded="false">展开</button>
+        <div class="more-body">我的经验：冰糖化成小泡转密泡就下肉，太晚就有焦苦味。书里女主和外婆的争执也像极了我家过年做菜的分歧。</div>
+      </article>
+      <article class="cmt">
+        <div class="who">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=100&q=70" alt="读者梅子的头像" loading="lazy" width="100" height="100">
+          <div><b>梅子</b><span>2026-11-27 读《深夜泡面的第七种做法》</span></div>
+        </div>
+        <p>短篇的好处是读完不累。第七种做法出来的时候，正好是我加班回家的十一点，看完真的给自己煮了一碗，还加了个蛋。推荐给所有深夜下班的人。</p>
+        <button class="more link-btn" aria-expanded="false">展开</button>
+        <div class="more-body">我把这篇分享给了同事，她说看完想找一本长篇继续追。下厨房小说的短篇与连载搭配得不错，适合零碎时间。</div>
+      </article>
+      <article class="cmt">
+        <div class="who">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=70" alt="读者老周的头像" loading="lazy" width="100" height="100">
+          <div><b>老周</b><span>2026-11-26 读《清晨五点的老面》</span></div>
+        </div>
+        <p>面食铺子的日常写得朴素，但细节都在：发面的时间、擀面的手感、蒸笼的层次。看完全书，会想起自家楼下那家早点铺。</p>
+        <button class="more link-btn" aria-expanded="false">展开</button>
+        <div class="more-body">已完结的作品适合一口气读完。书里写到父女之间不擅长表达，只用多蒸的馒头来沟通，读的时候确实有些动容。</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:var(--bg-2);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">FAQ</div>
+      <h2>关于下厨房小说的常见问题</h2>
+      <p>阅读、更新与投稿相关的问题都整理在这里，点击问题可展开回答。</p>
+    </div>
+    <div class="faq">
+      <div class="qa">
+        <button aria-expanded="false">下厨房小说的“厨房题材”具体包含哪些内容？</button>
+        <div class="ans">涵盖美食言情、厨房日常、古法家常、治愈短篇四大方向。只要故事以厨房、餐桌、菜市场或食肆为主要场景，食物参与人物关系推进，都可以归入。选题侧更看重食物的叙事功能，而不是单纯堆菜名。</div>
+      </div>
+      <div class="qa">
+        <button aria-expanded="false">连载更新频率是怎样的？落更会怎样？</button>
+        <div class="ans">平台默认每日 6:00 更新时段，具体由作者设置。入坑前可在书单卡片上看到“连载中”与已更章节数。作者连续三日未更新时，页面会标注调整说明，读者可订阅后再追。</div>
+      </div>
+      <div class="qa">
+        <button aria-expanded="false">可以投稿自己的厨房故事吗？</button>
+        <div class="ans">可以。请准备 3000 字以上试读章节与完整大纲，说明题材归属和预计篇幅。编辑会在一周内给出选题与结构建议。下厨房小说鼓励写作者从一道熟悉的菜写起，先写好灶台前的细节，再展开人物关系。</div>
+      </div>
+      <div class="qa">
+        <button aria-expanded="false">收藏和点赞会保留吗？</button>
+        <div class="ans">本站的点赞与收藏状态保存在本地浏览器，刷新页面后会恢复初始显示；若需要长期保存，可在订阅书友会邮件时填写感兴趣的书名，系统会按你的口味推送更新提醒。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <div class="eyebrow" style="color:#f7d3c4">Newsletter</div>
+        <h2>把下厨房小说的更新送到你桌上</h2>
+        <p>填写邮箱，每周四收到一次书单与连载提醒，包含新书开更、完结补推与作者厨房笔记，不发广告，可随时取消。</p>
+        <form id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="订阅邮箱">
+          <button class="btn" type="submit">订阅更新</button>
+        </form>
+        <div class="cta-note" id="subNote">我们只会用邮箱发送下厨房小说的书讯。</div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=700&q=70" alt="温暖灯光下的一碗热汤与厨房台面，对应下厨房小说的订阅书讯" loading="lazy" width="700" height="467" style="border-radius:16px;aspect-ratio:3/2;object-fit:cover;width:100%">
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="logo" href="#top" style="color:#fff"><i aria-hidden="true"></i>下厨房小说</a>
+        <p style="margin-top:.7rem">围绕厨房与餐桌展开的美食言情在线阅读平台，收录连载长篇、短篇与作者专栏，每日固定时段更新。</p>
+      </div>
+      <div>
+        <h4>阅读入口</h4>
+        <ul>
+          <li><a href="#books">热读书单</a></li>
+          <li><a href="#serial">连载更新</a></li>
+          <li><a href="#authors">作者专栏</a></li>
+          <li><a href="#talk">读者热议</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>题材分类</h4>
+        <ul>
+          <li><a href="#books">美食言情</a></li>
+          <li><a href="#books">厨房日常</a></li>
+          <li><a href="#books">古法家常</a></li>
+          <li><a href="#books">治愈短篇</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于平台</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">投稿与订阅</a></li>
+          <li><a href="#faq">更新说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 下厨房小说 · 美食言情在线阅读</span>
+      <span>内容为虚构创作，仅用于阅读体验展示</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab">
+  <button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">作者简介</h3>
+    <p id="modalBody"></p>
+    <button class="modal-close" id="modalClose">关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast'), tTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 筛选 + 搜索 */
+  var grid = document.getElementById('booksGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.book'));
+  var tagBar = document.getElementById('tagBar');
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = (currentTag === '全部') || (card.dataset.tag === currentTag);
+      var text = (card.dataset.text + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var ok = tagOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag'), function(b){
+      b.setAttribute('aria-pressed','false');
+    });
+    btn.setAttribute('aria-pressed','true');
+    currentTag = btn.dataset.tag;
+    applyFilter();
+  });
+
+  var sTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(sTimer);
+    sTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.like, 10);
+      var liked = btn.classList.toggle('on');
+      span.textContent = liked ? (base + 1) : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.firstChild.nodeValue = liked ? '💚 ' : '👍 ';
+      showToast(liked ? '已点赞，感谢你的推荐' : '已取消点赞');
+    }
+
+    if(btn.classList.contains('fav')){
+      var fav = btn.classList.toggle('on');
+      btn.textContent = fav ? '★ 已收藏' : '☆ 收藏';
+      showToast(fav ? '已收藏到你的书架' : '已取消收藏');
+    }
+
+    if(btn.classList.contains('copy')){
+      var title = btn.dataset.title || '下厨房小说';
+      var link = location.href.split('#')[0] + '#' + 'books';
+      var done = function(){ showToast('已复制《' + title.replace(/《|》/g,'') + '》的阅读链接'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = link;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('.cmt .more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var box = btn.closest('.cmt');
+      var open = box.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起' : '展开';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.qa button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var qa = btn.parentElement;
+      var open = qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  window.openModal = function(name, desc){
+    modalTitle.textContent = name + ' · 作者简介';
+    modalBody.textContent = desc;
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  };
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subNote = document.getElementById('subNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subNote.textContent = '邮箱格式好像不对，请检查后再试一次。';
+      subNote.style.color = '#ffe0c9';
+      subEmail.focus();
+      return;
+    }
+    subNote.textContent = '订阅成功！下一期下厨房小说书讯会发到 ' + v;
+    subNote.style.color = '#ffffff';
+    showToast('订阅成功，感谢加入书友会');
+    subEmail.value = '';
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "下厨房小说",
+  "alternateName": "下厨房小说在线阅读",
+  "url": "https://www.example.com/",
+  "description": "下厨房小说是围绕厨房与餐桌展开的美食言情在线阅读平台，收录连载长篇、短篇与作者专栏。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/#books?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "下厨房小说",
+  "slogan": "在厨房小说里读烟火爱情",
+  "description": "专注美食言情与厨房日常题材的中文小说阅读品牌，提供下厨房小说书单、连载更新与读者讨论。",
+  "foundingDate": "2019-06-01"
+}
+</script>
+</body>
+</html>
